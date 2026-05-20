@@ -9,8 +9,13 @@ public class Calculadora {
         this.n2 = n2;
     }
 
+
+    public double restar (){
+        return n1 - n2;
+    }
+
+
     public double sunar () {
         return n1+n2;
     }
-
 }
